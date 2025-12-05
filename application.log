@@ -1,0 +1,8 @@
+2025-11-29 13:18:56,440 - INFO - User has come to the market with 10$!
+2025-11-29 13:18:56,440 - INFO - User wants to buy strawberry for 15$.
+2025-11-29 13:18:56,440 - INFO - User cannot afford strawberry. Need 5$ more.
+2025-11-29 13:18:56,441 - INFO - User has come to the market with 20$!
+2025-11-29 13:18:56,441 - INFO - User wants to buy strawberry for 15$.
+2025-11-29 13:18:56,441 - INFO - User bought strawberry successfully.
+2025-11-29 13:18:56,441 - INFO - User has come to the market with 10$!
+2025-11-29 13:18:56,441 - ERROR - User tried to buy non-existing item: ps5.
